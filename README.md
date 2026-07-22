@@ -1,3 +1,3 @@
 # Training
 Training for git 
-and aslo github
+and aslo (github)
